@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "pyqt6>=6.12.1",
+    "pyside6>=6.12.1",
+]
 
 [project.scripts]
 pet = "pet:main"
